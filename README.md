@@ -21,12 +21,12 @@
 
 **Linux / macOS / GitHub Codespaces**
 ```sh
-curl -fsSL https://sumitvoid.github.io/tdata-tools.sh | sh
+curl -fsSL https://raw.githubusercontent.com/sumitvoid/tdata-tools/main/install.sh | sh
 ```
 
 **Windows (PowerShell)**
 ```powershell
-wsl -e sh -c "curl -fsSL https://sumitvoid.github.io/tdata-tools.sh | sh"
+wsl -e sh -c "curl -fsSL https://raw.githubusercontent.com/sumitvoid/tdata-tools/main/install.sh | sh"
 ```
 
 **Local Repo Setup**
