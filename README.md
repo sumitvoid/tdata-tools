@@ -24,11 +24,6 @@
 curl -fsSL https://raw.githubusercontent.com/sumitvoid/tdata-tools/main/install.sh | sh
 ```
 
-**Windows (PowerShell)**
-```powershell
-wsl -e sh -c "curl -fsSL https://raw.githubusercontent.com/sumitvoid/tdata-tools/main/install.sh | sh"
-```
-
 **Local Repo Setup**
 ```sh
 git clone https://github.com/sumitvoid/tdata-tools.git
